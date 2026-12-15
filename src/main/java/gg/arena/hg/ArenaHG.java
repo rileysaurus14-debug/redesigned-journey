@@ -32,7 +32,7 @@ public final class ArenaHG extends JavaPlugin implements Listener, CommandExecut
     private final Map<UUID,KitMode> playerKits = new HashMap<>();
     private final Set<UUID> queued = new LinkedHashSet<>(), alive = new LinkedHashSet<>(), ai = new HashSet<>();
     private final Map<UUID,Integer> sponsorPoints = new HashMap<>();
-    private final Map<String, Location> traps = new HashMap<>();
+    private final Map<String, String> traps = new HashMap<>();
     private NamespacedKey itemKey;
     private Location lobby, spawn;
     private State state = State.WAITING;
